@@ -6,7 +6,7 @@ Lisage oma wordpressi link
 https://wordpress.com/home/nikitaborodyaev.wordpress.com
 3. Programmeerimise harjutus:
 Mis programmeerimise keeled te teate?
-
+Python, Java, JavaScript, C, C++, PHP
 4. Digioskuste ülesanne:
 Mis command näitab git'i status?
 
