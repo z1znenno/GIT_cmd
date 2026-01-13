@@ -9,6 +9,6 @@ Mis programmeerimise keeled te teate?
 Python
 4. Digioskuste ülesanne:
 Mis command näitab git'i status?
-
+sinu git status
 5. Digioskuste ülesanne:
 Mis programmis me kirjutame Sisukord?
