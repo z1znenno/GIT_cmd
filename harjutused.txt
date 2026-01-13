@@ -3,7 +3,7 @@ Kas python on kõrgkeel või madalkeel?
 Kõrgkeel
 2. Digioskuste ülesanne:
 Lisage oma wordpressi link
-
+https://wordpress.com/home/nikitaborodyaev.wordpress.com
 3. Programmeerimise harjutus:
 Mis programmeerimise keeled te teate?
 
