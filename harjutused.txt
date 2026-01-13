@@ -1,0 +1,14 @@
+1. Programmeerimise harjutus:
+Kas python on kõrgkeel või madalkeel?
+
+2. Digioskuste ülesanne:
+Lisage oma wordpressi link
+
+3. Programmeerimise harjutus:
+Mis programmeerimise keeled te teate?
+
+4. Digioskuste ülesanne:
+Mis command näitab git'i status?
+
+5. Digioskuste ülesanne:
+Mis programmis me kirjutame Sisukord?
