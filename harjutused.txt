@@ -6,7 +6,7 @@ Lisage oma wordpressi link
 https://moodle.edu.ee/mod/forum/view.php?id=2871314
 3. Programmeerimise harjutus:
 Mis programmeerimise keeled te teate?
-
+Python
 4. Digioskuste ülesanne:
 Mis command näitab git'i status?
 
