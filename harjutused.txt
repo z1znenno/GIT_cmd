@@ -1,6 +1,6 @@
 1. Programmeerimise harjutus:
 Kas python on kõrgkeel või madalkeel?
-
+Python on kõrgkeel.
 2. Digioskuste ülesanne:
 Lisage oma wordpressi link
 
