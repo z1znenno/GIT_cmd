@@ -13,3 +13,4 @@ Mis command näitab git'i status?
 git status
 5. Digioskuste ülesanne:
 Mis programmis me kirjutame Sisukord?
+Sisukord kirjutame programmis Microsoft Word.
