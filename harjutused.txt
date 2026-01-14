@@ -6,7 +6,8 @@ Lisage oma wordpressi link
 https://konstantingaponenko.wordpress.com/
 3. Programmeerimise harjutus:
 Mis programmeerimise keeled te teate?
-
+Python
+Java
 4. Digioskuste ülesanne:
 Mis command näitab git'i status?
 
